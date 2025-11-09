@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".HomeFragment"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to GiveNTake"
+            android:textSize="40sp" />
+
+        <TextView
+            android:id="@+id/textView1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="30sp" />
+
+        <Button
+            android:id="@+id/btnGiver"
+            android:layout_width="match_parent"
+            android:layout_height="259dp"
+            android:layout_marginBottom="20sp"
+            android:backgroundTint="#82C3F6"
+            android:fontFamily="sans-serif-black"
+            android:text="GIVER"
+            android:textAlignment="viewStart"
+            android:textSize="60sp" />
+        <!--find the items that they need-->
+
+        <Button
+            android:id="@+id/btnTaker"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="20sp"
+            android:backgroundTint="#F1ADAD"
+            android:text="TAKER"
+            android:fontFamily="sans-serif-black"
+            android:textSize="60sp"
+            android:textAlignment="textEnd"
+            />
+        <!--\n\nFind the items you needed at here!-->
+
+    </LinearLayout>
+</layout>

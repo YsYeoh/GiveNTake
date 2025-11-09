@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "614522557131",
+    "firebase_url": "https://giventake-bf9fd-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "giventake-bf9fd",
+    "storage_bucket": "giventake-bf9fd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614522557131:android:5fb1c103838df8d19dc14e",
+        "android_client_info": {
+          "package_name": "com.example.giventake"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "614522557131-nred78p0f9dqr3i4ksh3np317gpdmb8g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDasBvjWl6loo_FP7e6IqMgN8DMcGzq7tE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "614522557131-nred78p0f9dqr3i4ksh3np317gpdmb8g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614522557131:android:5af24a4a788650b39dc14e",
+        "android_client_info": {
+          "package_name": "com.example.googlemapactivity"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "614522557131-nred78p0f9dqr3i4ksh3np317gpdmb8g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDasBvjWl6loo_FP7e6IqMgN8DMcGzq7tE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "614522557131-nred78p0f9dqr3i4ksh3np317gpdmb8g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="19dp" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose Image Here: "
+            android:textAlignment="center" />
+
+        <ImageView
+            android:id="@+id/input_productImage"
+            android:layout_width="match_parent"
+            android:layout_height="226dp"
+            app:srcCompat="@android:drawable/ic_menu_camera" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="19dp" />
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter the Item Name: "
+            android:textAlignment="center" />
+
+        <EditText
+            android:id="@+id/input_productName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Name"
+            android:inputType="text" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="19dp" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Give your Item a simple Description: "
+            android:textAlignment="center" />
+
+        <EditText
+            android:id="@+id/input_productDescription"
+            android:layout_width="match_parent"
+            android:layout_height="174dp"
+            android:ems="10"
+            android:hint="Description"
+            android:inputType="textImeMultiLine"
+            android:gravity="top"
+            />
+
+        <Button
+            android:id="@+id/button_submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit" />
+
+    </LinearLayout>
+</layout>
